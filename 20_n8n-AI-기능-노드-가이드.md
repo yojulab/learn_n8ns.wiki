@@ -1,3 +1,37 @@
+## 구조 다이어그램
+
+```mermaid
+graph TD
+    A["🤖 n8n AI 활용 방법"] --> B["AI 활용 자동화 워크플로우<br/>(정적)"]
+    A --> C["AI 에이전트<br/>(동적)"]
+
+    subgraph "AI 활용 자동화 워크플로우"
+        B --> B1["📋 작동 방식"]
+        B1 --> B1a["미리 정해둔 순서대로<br/>AI 툴 실행"]
+        
+        B --> B2["✅ 장점"]
+        B2 --> B2a["높은 안정성 및<br/>예측 가능성"]
+        
+        B --> B3["❌ 단점"]
+        B3 --> B3a["유연성 부족"]
+    end
+
+    subgraph "AI 에이전트"
+        C --> C1["📋 작동 방식"]
+        C1 --> C1a["AI가 스스로<br/>순서 판단 및 툴 활용"]
+        
+        C --> C2["✅ 장점"]
+        C2 --> C2a["높은 유연성 및<br/>확장성"]
+        
+        C --> C3["❌ 단점"]
+        C3 --> C3a["결과의 비예측성<br/>(환각 현상)"]
+    end
+
+    style A fill:#6366f1,stroke:#4f46e5,color:#fff
+    style B fill:#10b981,stroke:#059669,color:#fff
+    style C fill:#f59e0b,stroke:#d97706,color:#fff
+```
+---
 ## AI 활용 방법 비교
 
 ### 1. AI 활용 자동화 워크플로우 (정적 방식)
@@ -56,41 +90,6 @@ AI가 직접 상황을 판단하고 필요한 툴을 자율적으로 사용하�
 
 ---
 
-## 구조 다이어그램
-
-```mermaid
-graph TD
-    A["🤖 n8n AI 활용 방법"] --> B["AI 활용 자동화 워크플로우<br/>(정적)"]
-    A --> C["AI 에이전트<br/>(동적)"]
-
-    subgraph "AI 활용 자동화 워크플로우"
-        B --> B1["📋 작동 방식"]
-        B1 --> B1a["미리 정해둔 순서대로<br/>AI 툴 실행"]
-        
-        B --> B2["✅ 장점"]
-        B2 --> B2a["높은 안정성 및<br/>예측 가능성"]
-        
-        B --> B3["❌ 단점"]
-        B3 --> B3a["유연성 부족"]
-    end
-
-    subgraph "AI 에이전트"
-        C --> C1["📋 작동 방식"]
-        C1 --> C1a["AI가 스스로<br/>순서 판단 및 툴 활용"]
-        
-        C --> C2["✅ 장점"]
-        C2 --> C2a["높은 유연성 및<br/>확장성"]
-        
-        C --> C3["❌ 단점"]
-        C3 --> C3a["결과의 비예측성<br/>(환각 현상)"]
-    end
-
-    style A fill:#6366f1,stroke:#4f46e5,color:#fff
-    style B fill:#10b981,stroke:#059669,color:#fff
-    style C fill:#f59e0b,stroke:#d97706,color:#fff
-```
-
----
 
 ## 선택 가이드
 
