@@ -1,4 +1,4 @@
-- [n8n 자동화 도구 완전 가이드](https://igujcgua.gensparkspace.com/), [refer](https://notebooklm.google.com/notebook/7aa9eae1-0196-4cfc-b5d7-b78d6be1cf5f)
+- [n8n 완전 정복: 17개 핵심 노드로 자동화 80% 마스터하기](https://xnqbubky.gensparkspace.com/), [refer](https://notebooklm.google.com/notebook/7aa9eae1-0196-4cfc-b5d7-b78d6be1cf5f)
 
 ## 1. n8n 개요 및 자동화의 중요성
 
